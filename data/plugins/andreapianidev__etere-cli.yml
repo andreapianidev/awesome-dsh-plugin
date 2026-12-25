@@ -1,0 +1,6 @@
+url: https://github.com/andreapianidev/etere-cli
+name: andreapianidev/etere-cli
+category: tools
+description:
+  en: 'Shortwave and ham radio listening through the Etere.AI app for Mac: an MCP server and a skill to tune public web receivers, decode FT8, RTTY, CW and NAVTEX, and read broadcast schedules (macOS only, receive only).'
+icon: https://raw.githubusercontent.com/andreapianidev/etere-cli/main/assets/logo.png
